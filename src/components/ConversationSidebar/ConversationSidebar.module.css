@@ -1,0 +1,106 @@
+.sidebar {
+    width: 260px;
+    height: 100%;
+    background: var(--color-surface);
+    border-right: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+    flex-shrink: 0;
+    padding: 16px 12px;
+}
+
+.newChatBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 16px;
+    background: var(--color-primary-ultra-light);
+    color: var(--color-primary);
+    border: 1px solid color-mix(in srgb, var(--color-primary) 15%, transparent);
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 14px;
+    margin-bottom: 24px;
+    transition: all var(--transition-fast);
+}
+
+.newChatBtn:hover {
+    background: var(--color-primary-light);
+    border-color: var(--color-primary);
+}
+
+.list {
+    flex: 1;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    margin: 0 -4px;
+    padding: 0 4px;
+}
+
+.empty {
+    font-size: 13px;
+    color: var(--color-text-tertiary);
+    text-align: center;
+    padding: 20px;
+}
+
+.item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 12px;
+    border-radius: var(--radius-sm);
+    cursor: pointer;
+    transition: all var(--transition-fast);
+    position: relative;
+}
+
+.item:hover {
+    background: var(--color-border-light);
+}
+
+.active {
+    background: var(--color-primary-ultra-light);
+    color: var(--color-primary);
+}
+
+.active .icon {
+    color: var(--color-primary);
+}
+
+.icon {
+    flex-shrink: 0;
+    color: var(--color-text-tertiary);
+}
+
+.title {
+    flex: 1;
+    font-size: 13.5px;
+    font-weight: 500;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.deleteBtn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 24px;
+    height: 24px;
+    border-radius: var(--radius-xs);
+    color: var(--color-text-tertiary);
+    opacity: 0;
+    transition: all var(--transition-fast);
+}
+
+.item:hover .deleteBtn {
+    opacity: 1;
+}
+
+.deleteBtn:hover {
+    background: var(--color-danger);
+    color: white;
+}
